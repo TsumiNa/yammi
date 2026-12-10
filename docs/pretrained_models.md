@@ -226,7 +226,7 @@ release):
 - Models you train **from scratch** with this code on your own data are not covered. The code itself is
   Apache-2.0.
 - **Commercial use** is possible under a separate agreement with the authors: contact
-  [liu.chang@ism.ac.jp](mailto:liu.chang@ism.ac.jp). Use under such an agreement, or under a joint research
+  [yoshidar@ism.ac.jp](mailto:yoshidar@ism.ac.jp). Use under such an agreement, or under a joint research
   agreement with the authors, follows that agreement instead of the public licence.
 
 Data sources and their licences: [`docs/licensing/`](licensing/).
@@ -240,7 +240,7 @@ yammi export --config release.toml --run runs/order_00 --run runs/order_01 ... \
 
 # Review the card, then push: gated = public page, downloads after manual approval.
 yammi publish bundles/fm-v1 --repo TsumiNa/yammi --tag v1.0.0 --visibility gated \
-    --card-extra docs/licensing/citations.md --commercial-contact liu.chang@ism.ac.jp --dry-run
+    --card-extra docs/licensing/citations.md --commercial-contact yoshidar@ism.ac.jp --dry-run
 yammi publish bundles/fm-v1 --repo TsumiNa/yammi --tag v1.0.0 --visibility gated   # uploads the reviewed card
 ```
 

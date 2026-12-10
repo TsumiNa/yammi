@@ -8,7 +8,7 @@
   research agreement) follows it instead of the public licence. The access form's non-commercial checkbox
   reads "…, unless I have a separate agreement with the authors". A licence that already allows commercial
   use is refused. Without the option the card is unchanged. The `TsumiNa/yammi` card carries the offer
-  (contact liu.chang@ism.ac.jp); the weights and the `v1.0.0` tag are unchanged.
+  (contact yoshidar@ism.ac.jp); the weights and the `v1.0.0` tag are unchanged.
 
 - **`[finetune].init = "random"`** (with `--pretrained` and `freeze_encoder = false`) trains the bundle's
   architecture from fresh weights, seeded by `[training].seed`, instead of the released ones. Everything else
